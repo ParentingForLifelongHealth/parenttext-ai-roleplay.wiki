@@ -1,1 +1,42 @@
-Welcome to the parenttext-ai-roleplay wiki!
+Welcome to the ParentText AI Roleplay wiki!
+
+[Parenting for Lifelong Health](https://www.parentingforlifelonghealth.org/) (PLH) has developed ParentText, a chatbot that delivers evidence-based parenting programs through messaging platforms like WhatsApp. 
+
+To enhance ParentText, PLH in collaboration with [Humblebee](https://www.humblebee.se/) have developed the Parent Prep Lab, a generative AI feature that allows parents to role-play parenting skills with a personalised "child-bot" and receive feedback about skill application.
+
+The objective for the project is to answer the question: Can AI do effective role play taking on the role of both the child and the facilitator in a chat format. 
+
+# Overview 
+
+The goal is to create a chat based experience for a user (Parent) to roleplay parenting scenarios with an AI-child and an AI-facilitator or coach. 
+
+A "scenario" is the situation that will be enacted via roleplaying, and will have certain objectives, duration, context, and AI behaviors set by the designer of the scenario.  How to construct and refine scenarios will be covered in [[Scenario Design]].
+
+A specific instance of a roleplay parenting scenario ("Give Praise") is provided in [[Roleplay Example]] and also explains the connection to the scenario design. 
+
+
+# Design & Approach
+
+How do we make AI behave in a certain way and conform to our expectation? What do we optimize for if there is no "ground truth" and no obvious quantitative measure of quality? We opted to design for including expert feedback throughout the development. Moreover, we decided to (as far as possible) decouple the more static elements in source code from an extended `scenario configuration file` where scenarios,   LLM prompts and various other configurations are set. This allows designers and subject matter experts to quickly test and iterate on scenario design and AI roleplay behavior without needing to alter any code.
+
+Moreover, to further increase the speed of prototyping we use two separate environments: "The Lab Environment" and "Production Environment". The purpose of the former is to quickly create, test and iterate a `scenario configuration file`, which can then be consumed by the latter to serve up a multi-user solution via, e.g.,  Whatsapp or Telegram.  The code base for the two environments are provided in the project [repository](https://github.com/ParentingForLifelongHealth/parenttext-ai-roleplay).
+
+
+[[https://github.com/ParentingForLifelongHealth/parenttext-ai-roleplay/blob/main/assets/IterationLoops.png|alt=Iterations]]
+
+## Lab Environment
+
+Lorem ipsum
+
+## Production Environment
+
+Lorem ipsum
+
+# Future Work and Extensions
+
+Lorem ipsum
+
+
+
+
+
