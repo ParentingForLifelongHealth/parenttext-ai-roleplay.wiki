@@ -1,4 +1,4 @@
-Welcome to the ParentText AI Roleplay wiki!
+**Welcome to the ParentText AI Roleplay wiki!**
 
 [Parenting for Lifelong Health](https://www.parentingforlifelonghealth.org/) (PLH) has developed ParentText, a chatbot that delivers evidence-based parenting programs through messaging platforms like WhatsApp. 
 
@@ -10,7 +10,7 @@ The objective for the project is to answer the question: Can AI do effective rol
 
 The goal is to create a chat based experience for a user (Parent) to roleplay parenting scenarios with an AI-child and an AI-facilitator or coach. 
 
-A "scenario" is the situation that will be enacted via roleplaying, and will have certain objectives, duration, context, and AI behaviors set by the designer of the scenario.  How to construct and refine scenarios will be covered in [[Scenario Design]].
+A "scenario" is the situation that will be enacted via roleplaying, and will have certain objectives, duration, context, and AI behaviors set by the designer of the scenario.  How we define a roleplay conversation and the constraints we impose on the conversational structure is covered in [[Conversational Structure]]. How to construct and refine scenarios will be covered in [[Scenario Design]].
 
 A specific instance of a roleplay parenting scenario ("Give Praise") is provided in [[Roleplay Example]] and also explains the connection to the scenario design. 
 
