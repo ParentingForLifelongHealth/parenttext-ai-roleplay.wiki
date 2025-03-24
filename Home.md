@@ -26,7 +26,9 @@ Moreover, to further increase the speed of prototyping we use two separate envir
 
 ## Lab Environment
 
-Lorem ipsum
+The purpose of the [Lab environment](https://github.com/ParentingForLifelongHealth/parenttext-ai-roleplay/tree/main/PLH-python) is to provide a fast way for a single user to iterate on a `scenario configuration file`, experiment with model selection, prompts and scenario settings. The python code uses an open source Large Language Model (currently using models served by Together AI) and will create a chat experience in the terminal. 
+
+Roleplay "traces" (logs with conversation history and metadata) are automatically created. Once an working draft of  
 
 ## Production Environment
 
