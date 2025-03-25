@@ -7,11 +7,15 @@ The AI-assisted roleplay is designed around the Parent (P). A large language mod
 
 # High level structure and context
 
+The intended roleplay will occur in the broader context of [ParentText](https://globalparenting.org/parenttext/). For the purpose of this project we have designed it as a standalone application with integration with [TextIt](https://textit.com/), which is the platform used by ParentText.
+
+Every conversation is initiated by a `scenario description` that sets the scene. This is then followed by a number "turns" (or rounds) of conversation. A new turn starts anytime the Parent inputs a response. The number of turns in a roleplay does not have to be set, but different conditions that end the conversation can be defined in the `scenario configuration file`.
 
 ![Mechanics](https://github.com/ParentingForLifelongHealth/parenttext-ai-roleplay/blob/main/assets/roleplay%20mechanics.png)
 
 
 # Turns
 
+How a specific turn unfolds (i.e., if the Child responds only, or only the Facilitator, or both) is mainly determined the Facilitator LLM and its interpretation of the scenario objectives and current conversation history.
 
 ![Turn structure](https://github.com/ParentingForLifelongHealth/parenttext-ai-roleplay/blob/main/assets/turn%20structure.png)
