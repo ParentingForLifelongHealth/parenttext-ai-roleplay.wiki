@@ -32,11 +32,15 @@ Roleplay "traces" (logs with conversation history and metadata) are automaticall
 
 ## Production Environment
 
-Lorem ipsum
+The purpose of the [Production environment](https://github.com/ParentingForLifelongHealth/parenttext-ai-roleplay/tree/main/PLH-node) is to take the scenario configurations obtained through iteration in the Lab environment and serve them up in a Whatsapp / Telegram / Slack / etc context via the use of TextIt.
 
 # Future Work and Extensions
 
-Lorem ipsum
+The current work was intended as a proof-of-concept to assess the viability of current large language models to facilitate _good enough_ roleplay sessions in a mobile setting. However, the steps toward a full production deployment is not extensive:
+* The separation between code and scenario configurations allow for ease of creating multiple scenarios.
+* Multiple language support mainly relies on the capabilities of the underlying LLM, and only small changes in the initialization of scenarios are needed to support dozens of languages. The POC has been tested in English and Spanish.
+* The Production environment as-is can handle a very large number of users if deployed on elastic cloud servers. The LLMs used are serverless and scalable. What needs to be developed is monitoring etc., as described in [Production environment - README](https://github.com/ParentingForLifelongHealth/parenttext-ai-roleplay/tree/main/PLH-node)
+
 
 
 
