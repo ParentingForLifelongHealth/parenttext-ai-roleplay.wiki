@@ -5,7 +5,7 @@ This page outlines the overall logic and structure of the roleplay.
 The AI-assisted roleplay is designed around the following participants:
 * Parent (P): the user
 * Child (C): A large language model (LLM)
-* Facilitator (F): A LLM that provides feedback and scaffolding to the Parent
+* Facilitator (F): A large language model (LLM) that provides feedback and scaffolding to the Parent
 
 
 # High level structure and context
