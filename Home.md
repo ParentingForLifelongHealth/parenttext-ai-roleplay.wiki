@@ -4,7 +4,7 @@
 
 To enhance ParentText, PLH in collaboration with [Humblebee](https://www.humblebee.se/) have developed the Parent Prep Lab, a generative AI feature that allows parents to role-play parenting skills with a personalised "child-bot" and receive feedback about skill application.
 
-The objective for the project is to answer the question: Can AI do effective role play taking on the role of both the child and the facilitator in a chat format. 
+The objective for the project is to answer the question: Can AI do effective role play taking on the role of both the child and the facilitator in a chat format? 
 
 # Overview 
 
