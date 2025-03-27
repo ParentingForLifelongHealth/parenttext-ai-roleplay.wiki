@@ -19,7 +19,7 @@ Every conversation is initiated by a `scenario description` that sets the scene.
 
 # Turns
 
-How a specific turn unfolds (i.e., if the Child responds only, or only the Facilitator, or both) is mainly determined the Facilitator LLM and its interpretation of the scenario objectives and current conversation history. See [[Roleplay Example]] for a detailed example of a conversation.
+How a specific turn unfolds (i.e., if only the Child responds, only the Facilitator, or both) is mainly determined by the Facilitator LLM and its interpretation of the set scenario objectives and current conversation history. See [[Roleplay Example]] for a detailed example of a conversation.
 
 ![Turn structure](https://github.com/ParentingForLifelongHealth/parenttext-ai-roleplay/blob/main/assets/turn%20structure.png)
 
