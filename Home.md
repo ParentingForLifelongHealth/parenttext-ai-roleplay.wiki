@@ -44,7 +44,7 @@ The current work was intended as a proof-of-concept to assess the viability of c
     * Error handling
     * Multiple environments (Prod, Staging etc)
     * (Maybe) support for hosting the backend in multiple regions
-* As open source LLMs constantly improve, one would want to swap the currently used model for a new model and not have to do extensive manual testing. We would recommend to first produce a set of annotated conversation traces where domain experts have rated and commented on the LLM responses and reasoning, and then use run multiple roleplay instances where the role of the user (Parent) is taken by another LLM, and use [LLM-as-a-judge](https://huggingface.co/learn/cookbook/en/llm_judge) to assess the quality of the reasoning and responses (based on the expert annotations). The is shown as the 3rd iteration loop above.
+* As open source LLMs constantly improve, one would want to swap the currently used model for a new model and not have to do extensive manual testing. We would recommend to first produce a set of annotated conversation traces where domain experts have rated and commented on the LLM responses and reasoning, and then run multiple roleplay instances where the role of the user (Parent) is taken by another LLM, and use [LLM-as-a-judge](https://huggingface.co/learn/cookbook/en/llm_judge) to assess the quality of the reasoning and responses (based on the expert annotations). The is shown as the 3rd iteration loop above.
 
 
 
