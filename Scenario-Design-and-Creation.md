@@ -48,6 +48,10 @@ To develop a new scenario, follow these steps:
 
 * Specify when the scenario should end, such as when the parent successfully demonstrates a target behavior multiple times.
 
+7. **Models**
+
+* Specify the Large language model endpoint to use for the Child and Facilitator. Currently [Together AI's](https://www.together.ai/models) model library is used, but can be easily replaced with something else.
+
 
 ## Example: “Give Praise” Scenario
 
@@ -61,4 +65,4 @@ To develop a new scenario, follow these steps:
 
 * **Exit Conditions**: The scenario ends when the parent successfully praises their child twice within at least four turns.
 
-By following this structured approach, new scenarios can be developed to address a variety of parenting challenges, ensuring parents receive valuable practice in strengthening their communication and relationship with their child.
+By following this structured approach, new scenarios can be developed to address a variety of parenting challenges, ensuring parents receive valuable practice in strengthening their communication and relationship with their child. The above example is a highly simplified version - see [Give Praise scenario configuration file](https://github.com/ParentingForLifelongHealth/parenttext-ai-roleplay/blob/main/PLH-python/config/give_praise_english.yaml) to get a more complete example.
