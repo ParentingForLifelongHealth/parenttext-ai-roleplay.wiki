@@ -16,7 +16,7 @@ Each scenario follows a structured format that ensures consistency and effective
 
 5. **Conditions for AI Responses** – Decision-making rules for the AI to determine the next step and what turn type to choose next. These also include a short description of what happens after each path.
 
-7. **System Prompts** – Specific instructions guiding AI behavior, ensuring realistic, engaging, and contextually appropriate responses.
+6. **System Prompts** – Specific instructions guiding AI behavior, ensuring realistic, engaging, and contextually appropriate responses.
 
 
 ## How to Create a Scenario
@@ -36,15 +36,15 @@ To develop a new scenario, follow these steps:
 * Outline the key takeaways for the parent. Each objective should align with evidence-based parenting techniques and practical application.
 * List behaviors the parent should aim for and those they should avoid. Provide clear examples to help the AI-facilitator guide their responses.
 
-**5. Design AI Response Paths**
+**4. Design AI Response Paths**
 
 * Define conditions for different response types (e.g., neutral child response, positive reinforcement, facilitator intervention). This ensures the AI reacts appropriately to a wide range of parental inputs.
 
-**6. Write System Prompts**
+**5. Write System Prompts**
 
 * Develop structured prompts for both the AI child and facilitator to ensure consistent and realistic interactions. These should align with the scenario’s objectives and maintain engagement.
 
-**7. Define Exit Conditions**
+**6. Define Exit Conditions**
 
 * Specify when the scenario should end, such as when the parent successfully demonstrates a target behavior multiple times.
 
