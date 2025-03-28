@@ -1,10 +1,10 @@
 ## Overview
-The scenario design "developed" is a structured approach to developing interactive role-playing experiences that help parents practice key parenting techniques in a simulated environment. These scenarios guide parents through realistic situations, allowing them to receive feedback and refine their interactions both during and after the role-playing.
+Scenario design follows a structured approach to developing interactive role-playing experiences that help parents practice key parenting techniques in a simulated environment. These scenarios guide parents through realistic situations, allowing them to receive feedback and refine their interactions both during and after the role-playing.
 
 
 ## Key Components of a Scenario
 
-Each scenario follows a structured format that ensures consistency and effectiveness. The main components include:
+Each scenario follows a structured format that ensures consistency and effectiveness. All the below aspects are included in a `scenario configuration file` using a [YAML](https://en.wikipedia.org/wiki/YAML) format. The main components include:
 
 1. **Scenario Name** – A brief, descriptive title summarizing the focus of the interaction.
 
