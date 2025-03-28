@@ -1,1 +1,5 @@
+This example illustrates how an AI-powered role-play scenario unfolds, guiding a parent through interactions with a virtual child while receiving real-time feedback from an AI facilitator. The conversation is structured into turns, where the parent's responses influence the child's reactions and determine the AI's next decision. The Decision-maker AI evaluates each response, categorizing it based on alignment with the scenario objectives and determining whether facilitator intervention is needed. The facilitator provides nudges to help the parent improve their responses, reinforcing key parenting skills such as acknowledging effort and providing positive reinforcement. 
+
+The role-play concludes with a reflection phase, encouraging self-assessment and learning, as well as a summary of the conversation and how it went. 
+
 [[https://github.com/ParentingForLifelongHealth/parenttext-ai-roleplay/blob/main/assets/Role-Play_Example.png|alt=Role-Play]]
