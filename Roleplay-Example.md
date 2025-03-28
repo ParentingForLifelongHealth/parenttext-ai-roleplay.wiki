@@ -7,5 +7,5 @@ The AI follows a structured decision-making process to determine the most approp
 
 As part of this process, the decision-maker AI also provides a reasoning for each decision, explaining why a specific path was chosen. This reasoning is then used by the facilitator AI to craft its responses, ensuring that feedback is relevant, supportive, and aligned with the learning goals. This structured approach keeps the interaction dynamic while reinforcing effective parenting strategies.
 
-[[https://github.com/ParentingForLifelongHealth/parenttext-ai-roleplay/blob/main/assets/Role-Play_Example.png|alt=Role-Play]]
 [[https://github.com/ParentingForLifelongHealth/parenttext-ai-roleplay/blob/main/assets/Conditions_for_decision-making.png|alt=Conditions]]
+[[https://github.com/ParentingForLifelongHealth/parenttext-ai-roleplay/blob/main/assets/Role-Play_Example.png|alt=Role-Play]]
