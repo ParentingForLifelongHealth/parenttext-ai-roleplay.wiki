@@ -1,5 +1,5 @@
 ## Overview
-Scenario design is a structured approach to developing interactive role-playing experiences that help parents practice key parenting techniques in a simulated environment. These scenarios guide parents through realistic situations, allowing them to receive feedback and refine their interactions in a safe, controlled setting.
+The scenario design "developed" is a structured approach to developing interactive role-playing experiences that help parents practice key parenting techniques in a simulated environment. These scenarios guide parents through realistic situations, allowing them to receive feedback and refine their interactions both during and after the role-playing.
 
 
 ## Key Components of a Scenario
@@ -10,13 +10,11 @@ Each scenario follows a structured format that ensures consistency and effective
 
 2. **Scenario Description** – A short narrative setting the context for the scenario, including relevant background details.
 
-3. **Conversation Initiator** – Defines whether the parent or child starts the interaction.
+3. **Conversation Initiator** – Defines whether the parent or AI-child starts the interaction.
 
-4. **Objectives** – Clear guidelines on what the parent should achieve in the scenario, grounded in best practices for parent-child interactions.
+4. **Objectives and Do’s and Don’ts** – Clear guidelines on what the parent should achieve in the scenario, grounded in best practices for parent-child interactions. A structured list of encouraged behaviors and actions to avoid, ensuring the parent develops effective communication skills.
 
-5. **Do’s and Don’ts** – A structured list of encouraged behaviors and actions to avoid, ensuring the parent develops effective communication skills.
-
-6. **Conditions for AI Responses** – Decision-making rules that determine how the AI child and facilitator respond to the parent’s input.
+5. **Conditions for AI Responses** – Decision-making rules for the AI to determine the next step and what turn type to choose next. These also include a short description of what happens after each path.
 
 7. **System Prompts** – Specific instructions guiding AI behavior, ensuring realistic, engaging, and contextually appropriate responses.
 
@@ -33,13 +31,10 @@ To develop a new scenario, follow these steps:
 
 * Write a concise but descriptive scenario introduction. This should provide the necessary context while leaving room for natural interactions.
 
-**3. Establish Learning Objectives**
+**3. Establish Learning Objectives and Create Do’s and Don’ts**
 
 * Outline the key takeaways for the parent. Each objective should align with evidence-based parenting techniques and practical application.
-
-**4. Create Do’s and Don’ts**
-
-* List behaviors the parent should aim for and those they should avoid. Provide clear examples to help guide their responses.
+* List behaviors the parent should aim for and those they should avoid. Provide clear examples to help the AI-facilitator guide their responses.
 
 **5. Design AI Response Paths**
 
@@ -58,13 +53,9 @@ To develop a new scenario, follow these steps:
 
 * **Scenario Name**: Give Praise
 
-* **Description**: Your child waited patiently while you were busy paying at the store. Now, they seek your attention.
+* **Description**: You were busy paying at the store. Your child wanted your attention to say something, but managed to wait without interrupting until you were done.
 
-* **Objectives**: Encourage parents to use specific, warm, and effort-focused praise.
-
-* * Do’s: Use labeled praise, recognize effort, and make praise feel genuine.
-
-* * Don’ts: Avoid sarcasm, over-exaggeration, or comparisons with others.
+* **Objectivesa, Do's and Don'ts**: Encourage parents to use specific, warm, and effort-focused praise. Use labeled praise, recognize effort, and make praise feel genuine. Avoid sarcasm, over-exaggeration, or comparisons with others.
 
 * **Response Paths**: AI responses are determined based on the parent’s alignment with the objectives, ensuring meaningful interactions.
 
