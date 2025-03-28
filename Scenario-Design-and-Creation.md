@@ -23,28 +23,28 @@ Each scenario follows a structured format that ensures consistency and effective
 
 To develop a new scenario, follow these steps:
 
-**1. Define the Focus**
+1. **Define the Focus**
 
 * Choose a specific parenting skill or challenge to address (e.g., giving praise, setting routines, managing emotions).
 
-**2. Set the Scene**
+2. **Set the Scene**
 
 * Write a concise but descriptive scenario introduction. This should provide the necessary context while leaving room for natural interactions.
 
-**3. Establish Learning Objectives and Create Do’s and Don’ts**
+3. **Establish Learning Objectives and Create Do’s and Don’ts**
 
 * Outline the key takeaways for the parent. Each objective should align with evidence-based parenting techniques and practical application.
 * List behaviors the parent should aim for and those they should avoid. Provide clear examples to help the AI-facilitator guide their responses.
 
-**4. Design AI Response Paths**
+4. **Design AI Response Paths**
 
 * Define conditions for different response types (e.g., neutral child response, positive reinforcement, facilitator intervention). This ensures the AI reacts appropriately to a wide range of parental inputs.
 
-**5. Write System Prompts**
+5. **Write System Prompts**
 
 * Develop structured prompts for both the AI child and facilitator to ensure consistent and realistic interactions. These should align with the scenario’s objectives and maintain engagement.
 
-**6. Define Exit Conditions**
+6. **Define Exit Conditions**
 
 * Specify when the scenario should end, such as when the parent successfully demonstrates a target behavior multiple times.
 
