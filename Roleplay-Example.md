@@ -1,1 +1,1 @@
-Lorem ipsum bacon.
+[[https://github.com/ParentingForLifelongHealth/parenttext-ai-roleplay/blob/main/assets/Role-Play_Examples.png|alt=Role-Play]]
